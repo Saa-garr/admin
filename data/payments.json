@@ -1,0 +1,41 @@
+{
+  "methods": {
+    "cod": {
+      "enabled": true,
+      "label": "ক্যাশ অন ডেলিভারি (COD)",
+      "instructions": "পণ্য হাতে পেয়ে ডেলিভারি ম্যানকে মূল্য পরিশোধ করুন।"
+    },
+    "bkash": {
+      "enabled": true,
+      "label": "বিকাশ (bKash)",
+      "number": "01518955440",
+      "account_type": "পার্সোনাল",
+      "trx_required": true,
+      "instructions": "উপরের বিকাশ নম্বরে Send Money করে TrxID এবং প্রেরকের নম্বর দিন।",
+      "api_key_masked": "••••8942"
+    },
+    "bank": {
+      "enabled": true,
+      "label": "ব্যাংক ট্রান্সফার",
+      "bank_name": "ইসলামী ব্যাংক বাংলাদেশ পিএলসি",
+      "account_name": "তাইয়্যিব এগ্রো",
+      "account_no": "20501234567890",
+      "branch": "রংপুর শাখা",
+      "trx_required": true,
+      "instructions": "ব্যাংকে টাকা জমা দিয়ে ট্রানজ্যাকশন রেফারেন্স নম্বর দিন।",
+      "secret_masked": "••••4410"
+    }
+  },
+  "refunds": [
+    {
+      "id": 1,
+      "order_id": "TB-10018",
+      "customer_name": "আব্দুর রহমান",
+      "reason": "গ্রাহকের অনুরোধে বাতিল",
+      "amount": 1820,
+      "method": "bkash",
+      "state": "refunded",
+      "created_at": "2026-11-23T11:20:00+06:00"
+    }
+  ]
+}

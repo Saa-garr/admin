@@ -1,0 +1,250 @@
+{
+  "groups": [
+    {
+      "id": "overview",
+      "label": "ড্যাশবোর্ড",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "dashboard",
+          "label": "ড্যাশবোর্ড",
+          "route": "/dashboard",
+          "icon": "layout-dashboard",
+          "permission": "dashboard.view",
+          "visible": true
+        },
+        {
+          "id": "reports",
+          "label": "রিপোর্ট ও অ্যানালিটিক্স",
+          "route": "/reports",
+          "icon": "bar-chart-3",
+          "permission": "reports.view",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "label": "দোকান",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "products",
+          "label": "পণ্য",
+          "route": "/products",
+          "icon": "package",
+          "permission": "products.view",
+          "visible": true
+        },
+        {
+          "id": "categories",
+          "label": "ক্যাটাগরি",
+          "route": "/categories",
+          "icon": "folder",
+          "permission": "products.view",
+          "visible": true
+        },
+        {
+          "id": "brands",
+          "label": "ব্র্যান্ড",
+          "route": "/brands",
+          "icon": "tag",
+          "permission": "products.view",
+          "visible": true
+        },
+        {
+          "id": "services",
+          "label": "সার্ভিস ম্যানেজমেন্ট",
+          "route": "/services",
+          "icon": "wrench",
+          "permission": "products.view",
+          "visible": true
+        },
+        {
+          "id": "inventory",
+          "label": "ইনভেন্টরি",
+          "route": "/inventory",
+          "icon": "warehouse",
+          "badgeKey": "lowStock",
+          "badgeType": "warn",
+          "permission": "products.view",
+          "visible": true
+        },
+        {
+          "id": "shop-settings",
+          "label": "শপ ও পণ্য পেজ সেটিংস",
+          "route": "/shop-settings",
+          "icon": "sliders-horizontal",
+          "permission": "settings.view",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "label": "বিক্রয়",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "orders",
+          "label": "অর্ডার",
+          "route": "/orders",
+          "icon": "clipboard-list",
+          "badgeKey": "pendingOrders",
+          "badgeType": "gold",
+          "permission": "orders.view",
+          "visible": true
+        },
+        {
+          "id": "customers",
+          "label": "গ্রাহক",
+          "route": "/customers",
+          "icon": "users",
+          "permission": "customers.view",
+          "visible": true
+        },
+        {
+          "id": "coupons",
+          "label": "কুপন",
+          "route": "/coupons",
+          "icon": "ticket-percent",
+          "permission": "coupons.view",
+          "visible": true
+        },
+        {
+          "id": "payments",
+          "label": "পেমেন্ট",
+          "route": "/payments",
+          "icon": "credit-card",
+          "permission": "orders.view",
+          "visible": true
+        },
+        {
+          "id": "shipping",
+          "label": "শিপিং ও ডেলিভারি",
+          "route": "/shipping",
+          "icon": "truck",
+          "permission": "settings.view",
+          "visible": true
+        },
+        {
+          "id": "wholesale",
+          "label": "পাইকারি ও অগ্রিম",
+          "route": "/wholesale",
+          "icon": "handshake",
+          "permission": "orders.view",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "website",
+      "label": "ওয়েবসাইট",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "homepage",
+          "label": "ব্যানার ও হোমপেজ",
+          "route": "/homepage",
+          "icon": "image",
+          "permission": "content.view",
+          "visible": true
+        },
+        {
+          "id": "pages",
+          "label": "ওয়েবসাইট পেজ",
+          "route": "/pages",
+          "icon": "file-text",
+          "permission": "content.view",
+          "visible": true
+        },
+        {
+          "id": "navigation",
+          "label": "নেভিগেশন ও ফুটার",
+          "route": "/navigation",
+          "icon": "compass",
+          "permission": "content.view",
+          "visible": true
+        },
+        {
+          "id": "search",
+          "label": "সার্চ",
+          "route": "/search",
+          "icon": "search",
+          "permission": "content.view",
+          "visible": true
+        },
+        {
+          "id": "popups",
+          "label": "অফার পপআপ",
+          "route": "/popups",
+          "icon": "message-circle",
+          "permission": "content.view",
+          "visible": true
+        },
+        {
+          "id": "messages",
+          "label": "মেসেজ",
+          "route": "/messages",
+          "icon": "mail",
+          "badgeKey": "unreadMessages",
+          "badgeType": "info",
+          "permission": "content.view",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "alerts",
+      "label": "বিজ্ঞপ্তি",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "notifications",
+          "label": "নোটিফিকেশন ও লগ",
+          "route": "/notifications",
+          "icon": "bell",
+          "permission": "dashboard.view",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "label": "সিস্টেম",
+      "visible": true,
+      "collapsed": false,
+      "items": [
+        {
+          "id": "stores",
+          "label": "স্টোর / ব্রাঞ্চ",
+          "route": "/stores",
+          "icon": "store",
+          "permission": "settings.view",
+          "visible": true
+        },
+        {
+          "id": "settings",
+          "label": "ওয়েবসাইট সেটিংস",
+          "route": "/settings",
+          "icon": "settings-2",
+          "permission": "settings.view",
+          "visible": true
+        },
+        {
+          "id": "admins",
+          "label": "অ্যাডমিন ও রোল",
+          "route": "/admins",
+          "icon": "shield-check",
+          "permission": "admins.view",
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Facebook Ads",
+      "description": "টার্গেটেড অডিয়েন্স, মেসেঞ্জার ও কনভার্শন বিজ্ঞাপন ব্যবস্থাপনা",
+      "image": "assets/img/services/facebook-ads.webp",
+      "features": ["ক্যাম্পেইন সেটআপ", "অডিয়েন্স টার্গেটিং", "মেসেঞ্জার অ্যাডস", "বিজ্ঞাপন ব্যবস্থাপনা", "রিপোর্টিং"],
+      "price_type": "negotiable",
+      "price": 0,
+      "whatsapp": "8801518955440",
+      "order": 1,
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "name": "Google Ads",
+      "description": "সার্চ ক্যাম্পেইন, কীওয়ার্ড রিসার্চ ও ROI অপটিমাইজেশন",
+      "image": "assets/img/services/google-ads.webp",
+      "features": ["সার্চ ক্যাম্পেইন", "কীওয়ার্ড রিসার্চ", "কনভার্সন ট্র্যাকিং", "ক্যাম্পেইন অপটিমাইজেশন"],
+      "price_type": "negotiable",
+      "price": 0,
+      "whatsapp": "8801518955440",
+      "order": 2,
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "name": "Web Services",
+      "description": "বিজনেস ওয়েবসাইট, ল্যান্ডিং পেজ ও WordPress সাইট তৈরি",
+      "image": "assets/img/services/web-services.webp",
+      "features": ["বিজনেস ওয়েবসাইট তৈরি", "ল্যান্ডিং পেজ তৈরি", "WordPress ওয়েবসাইট তৈরি", "ওয়েবসাইট মেইনটেন্যান্স"],
+      "price_type": "fixed",
+      "price": 12000,
+      "whatsapp": "8801518955440",
+      "order": 3,
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "name": "Digital Marketing",
+      "description": "সোশ্যাল মিডিয়া ম্যানেজমেন্ট ও পূর্ণাঙ্গ মার্কেটিং স্ট্র্যাটেজি",
+      "image": "assets/img/services/digital-marketing.webp",
+      "features": ["সোশ্যাল মিডিয়া ম্যানেজমেন্ট", "কনটেন্ট প্ল্যানিং", "বেসিক SEO", "মার্কেটিং স্ট্র্যাটেজি"],
+      "price_type": "fixed",
+      "price": 8000,
+      "whatsapp": "8801518955440",
+      "order": 4,
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "name": "Document Services",
+      "description": "প্রফেশনাল ডকুমেন্ট তৈরি, ফরম্যাটিং ও অফিসিয়াল সাপোর্ট",
+      "image": "assets/img/services/document-services.webp",
+      "features": ["ডকুমেন্ট তৈরি ও ফরম্যাটিং", "প্রয়োজন অনুযায়ী অন্যান্য ডকুমেন্ট-সংক্রান্ত সেবা"],
+      "price_type": "negotiable",
+      "price": 0,
+      "whatsapp": "8801518955440",
+      "order": 5,
+      "is_active": true
+    }
+  ],
+  "inquiries": [
+    {
+      "id": 101,
+      "service_name": "Facebook Ads",
+      "customer_name": "আরিফুল ইসলাম",
+      "phone": "01712009988",
+      "note": "ই-কমার্স বুস্টিংয়ের জন্য মাসিক প্যাকেজ জানতে চাই।",
+      "status": "new",
+      "created_at": "2026-11-30T09:10:00+06:00"
+    },
+    {
+      "id": 102,
+      "service_name": "Web Services",
+      "customer_name": "মেহেদী হাসান",
+      "phone": "01815667788",
+      "note": "একটি এগ্রো ফার্মের ল্যান্ডিং পেজ তৈরি করতে চাই।",
+      "status": "in_progress",
+      "created_at": "2026-11-28T14:30:00+06:00"
+    }
+  ]
+}

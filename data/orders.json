@@ -1,0 +1,180 @@
+[
+  {
+    "id": "TB-10025",
+    "customer_id": 1,
+    "customer_name": "আব্দুর রহমান",
+    "customer_phone": "01711223344",
+    "order_type": "retail",
+    "brand_id": "agro",
+    "items": [
+      { "product_id": 1, "name": "খাঁটি গাওয়া ঘি ৫০০ গ্রাম", "qty": 2, "price": 1250, "image": "assets/img/products/ghee.jpg" }
+    ],
+    "status": "pending",
+    "status_code": 0,
+    "subtotal": 2500,
+    "delivery_charge": 20,
+    "discount": 250,
+    "coupon_code": "WELCOME10",
+    "total": 2270,
+    "payment": { "method": "bkash", "amount": 2270, "trx_id": "BKA9X21M", "sender": "01711223344", "state": "pending" },
+    "delivery": { "mode": "city", "label": "রংপুর শহর", "pickup_location_id": null, "address": { "district": "রংপুর", "upazila": "রংপুর সদর", "street": "সাতমাথা, রোড ৪" }, "tracking_no": "", "courier_id": null },
+    "advance": { "amount": 0, "lock_until": null },
+    "notes": [{ "by": "তানভীর আহমেদ", "at": "2026-11-30T10:42:00+06:00", "text": "গ্রাহক দুপুরের মধ্যে ডেলিভারি চেয়েছেন।" }],
+    "timeline": [{ "status": "অর্ডার গৃহীত", "at": "2026-11-30T10:40:00+06:00", "by": "ওয়েবসাইট" }],
+    "created_at": "2026-11-30T10:40:00+06:00"
+  },
+  {
+    "id": "TB-10024",
+    "customer_id": 2,
+    "customer_name": "ফাতিমা তুজ জোহরা",
+    "customer_phone": "01819334455",
+    "order_type": "retail",
+    "brand_id": "noor",
+    "items": [
+      { "product_id": 301, "name": "মেয়েদের আবায়া", "qty": 1, "price": 2800, "image": "assets/img/products/noor/abaya.jpg" }
+    ],
+    "status": "processing",
+    "status_code": 2,
+    "subtotal": 2800,
+    "delivery_charge": 150,
+    "discount": 0,
+    "coupon_code": null,
+    "total": 2950,
+    "payment": { "method": "bkash", "amount": 2950, "trx_id": "BKA7L88Q", "sender": "01819334455", "state": "pending" },
+    "delivery": { "mode": "nationwide", "label": "সমগ্র বাংলাদেশ", "pickup_location_id": null, "address": { "district": "ঢাকা", "upazila": "মিরপুর", "street": "সেকশন ১০, ব্লক সি" }, "tracking_no": "SF-88921", "courier_id": 1 },
+    "advance": { "amount": 0, "lock_until": null },
+    "notes": [],
+    "timeline": [
+      { "status": "অর্ডার গৃহীত", "at": "2026-11-29T18:10:00+06:00", "by": "ওয়েবসাইট" },
+      { "status": "নিশ্চিত", "at": "2026-11-29T19:00:00+06:00", "by": "তানভীর আহমেদ" },
+      { "status": "প্যাকিং", "at": "2026-11-30T09:00:00+06:00", "by": "অর্ডার ম্যানেজার" }
+    ],
+    "created_at": "2026-11-29T18:10:00+06:00"
+  },
+  {
+    "id": "TB-10023",
+    "customer_id": 3,
+    "customer_name": "মোঃ কামরুল ইসলাম",
+    "customer_phone": "01912556677",
+    "order_type": "wholesale",
+    "brand_id": "agro",
+    "items": [
+      { "product_id": 101, "name": "সাহিওয়াল ক্রস ষাঁড়", "qty": 1, "price": 85000, "image": "assets/img/products/cow.jpg" }
+    ],
+    "status": "confirmed",
+    "status_code": 1,
+    "subtotal": 85000,
+    "delivery_charge": 0,
+    "discount": 0,
+    "coupon_code": null,
+    "total": 85000,
+    "payment": { "method": "bank", "amount": 20000, "trx_id": "IBBL-55412", "sender": "01912556677", "state": "verified" },
+    "delivery": { "mode": "farm", "label": "খামার থেকে সংগ্রহ", "pickup_location_id": "farm", "address": { "district": "রংপুর", "upazila": "রংপুর সদর", "street": "পশ্চিম খাসবাগ" }, "tracking_no": "", "courier_id": null },
+    "advance": { "amount": 20000, "lock_until": "2026-12-01T23:59:00+06:00" },
+    "notes": [{ "by": "তানভীর আহমেদ", "at": "2026-11-28T16:00:00+06:00", "text": "অগ্রিম ৳২০,০০০ ব্যাংক যাচাই সম্পন্ন।" }],
+    "timeline": [
+      { "status": "অর্ডার গৃহীত", "at": "2026-11-28T15:30:00+06:00", "by": "ওয়েবসাইট" },
+      { "status": "নিশ্চিত", "at": "2026-11-28T16:00:00+06:00", "by": "তানভীর আহমেদ" }
+    ],
+    "created_at": "2026-11-28T15:30:00+06:00"
+  },
+  {
+    "id": "TB-10022",
+    "customer_id": 4,
+    "customer_name": "সাইফুল্লাহ খালেদ",
+    "customer_phone": "01614778899",
+    "order_type": "retail",
+    "brand_id": "khata",
+    "items": [
+      { "product_id": 204, "name": "সায়েন্টিফিক ক্যালকুলেটর", "qty": 2, "price": 1200, "image": "assets/img/products/khata/calculator.jpg" }
+    ],
+    "status": "delivered",
+    "status_code": 4,
+    "subtotal": 2400,
+    "delivery_charge": 0,
+    "discount": 240,
+    "coupon_code": "WELCOME10",
+    "total": 2160,
+    "payment": { "method": "cod", "amount": 2160, "trx_id": "", "sender": "", "state": "verified" },
+    "delivery": { "mode": "showroom", "label": "শোরুম থেকে সংগ্রহ", "pickup_location_id": "rangpur", "address": { "district": "রংপুর", "upazila": "রংপুর সদর", "street": "রংপুর শোরুম" }, "tracking_no": "", "courier_id": null },
+    "advance": { "amount": 0, "lock_until": null },
+    "notes": [],
+    "timeline": [
+      { "status": "অর্ডার গৃহীত", "at": "2026-11-25T11:00:00+06:00", "by": "ওয়েবসাইট" },
+      { "status": "ডেলিভারি সম্পন্ন", "at": "2026-11-26T17:15:00+06:00", "by": "শোরুম" }
+    ],
+    "created_at": "2026-11-25T11:00:00+06:00"
+  },
+  {
+    "id": "TB-10021",
+    "customer_id": 5,
+    "customer_name": "নাজমুল হাসান",
+    "customer_phone": "01518112233",
+    "order_type": "retail",
+    "brand_id": "agro",
+    "items": [
+      { "product_id": 6, "name": "খেজুর গুড় (পাটালি) ১ কেজি", "qty": 3, "price": 480, "image": "assets/img/products/jaggery.jpg" }
+    ],
+    "status": "shipped",
+    "status_code": 3,
+    "subtotal": 1440,
+    "delivery_charge": 150,
+    "discount": 0,
+    "coupon_code": null,
+    "total": 1590,
+    "payment": { "method": "cod", "amount": 1590, "trx_id": "", "sender": "", "state": "unpaid" },
+    "delivery": { "mode": "nationwide", "label": "সমগ্র বাংলাদেশ", "pickup_location_id": null, "address": { "district": "বগুড়া", "upazila": "বগুড়া সদর", "street": "সাতমাথা" }, "tracking_no": "PATH-44102", "courier_id": 2 },
+    "advance": { "amount": 0, "lock_until": null },
+    "notes": [],
+    "timeline": [{ "status": "কুরিয়ারে", "at": "2026-11-27T13:00:00+06:00", "by": "অর্ডার ম্যানেজার" }],
+    "created_at": "2026-11-26T09:15:00+06:00"
+  },
+  {
+    "id": "TB-10019",
+    "customer_id": 3,
+    "customer_name": "মোঃ কামরুল ইসলাম",
+    "customer_phone": "01912556677",
+    "order_type": "wholesale",
+    "brand_id": "agro",
+    "items": [
+      { "product_id": 106, "name": "মিনিকেট চাল (৫০ কেজি বস্তা)", "qty": 10, "price": 3300, "image": "assets/img/products/rice-minikit.jpg" }
+    ],
+    "status": "processing",
+    "status_code": 2,
+    "subtotal": 33000,
+    "delivery_charge": 0,
+    "discount": 0,
+    "coupon_code": null,
+    "total": 33000,
+    "payment": { "method": "bkash", "amount": 10000, "trx_id": "BKA1Z99C", "sender": "01912556677", "state": "verified" },
+    "delivery": { "mode": "farm", "label": "হোম ডেলিভারি / ট্রাকে পরিবহন", "pickup_location_id": "farm", "address": { "district": "রংপুর", "upazila": "রংপুর সদর", "street": "পশ্চিম খাসবাগ" }, "tracking_no": "", "courier_id": null },
+    "advance": { "amount": 10000, "lock_until": "2026-11-30T23:59:00+06:00" },
+    "notes": [],
+    "timeline": [{ "status": "অগ্রিম নিশ্চিত", "at": "2026-11-27T12:00:00+06:00", "by": "তানভীর আহমেদ" }],
+    "created_at": "2026-11-27T11:30:00+06:00"
+  },
+  {
+    "id": "TB-10018",
+    "customer_id": 1,
+    "customer_name": "আব্দুর রহমান",
+    "customer_phone": "01711223344",
+    "order_type": "retail",
+    "brand_id": "noor",
+    "items": [
+      { "product_id": 304, "name": "পুরুষদের পাঞ্জাবি", "qty": 1, "price": 1800, "image": "assets/img/products/noor/panjabi.jpg" }
+    ],
+    "status": "cancelled",
+    "status_code": -1,
+    "subtotal": 1800,
+    "delivery_charge": 20,
+    "discount": 0,
+    "coupon_code": null,
+    "total": 1820,
+    "payment": { "method": "cod", "amount": 1820, "trx_id": "", "sender": "", "state": "failed" },
+    "delivery": { "mode": "city", "label": "রংপুর শহর", "pickup_location_id": null, "address": { "district": "রংপুর", "upazila": "রংপুর সদর", "street": "সাতমাথা" }, "tracking_no": "", "courier_id": null },
+    "advance": { "amount": 0, "lock_until": null },
+    "notes": [{ "by": "তানভীর আহমেদ", "at": "2026-11-22T14:00:00+06:00", "text": "গ্রাহকের অনুরোধে বাতিল করা হয়েছে।" }],
+    "timeline": [{ "status": "বাতিল", "at": "2026-11-22T14:00:00+06:00", "by": "তানভীর আহমেদ" }],
+    "created_at": "2026-11-22T10:00:00+06:00"
+  }
+]

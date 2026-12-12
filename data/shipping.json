@@ -1,0 +1,25 @@
+{
+  "free_delivery": {
+    "enabled": false,
+    "min_order": 3000,
+    "areas": ["রংপুর", "ঢাকা"]
+  },
+  "areas": [
+    { "id": "rangpur_city", "division": "রংপুর", "district": "রংপুর", "upazila": "রংপুর সদর", "group": "রংপুর শহর", "charge": 20 },
+    { "id": "dhaka_city", "division": "ঢাকা", "district": "ঢাকা", "upazila": "সকল থানা", "group": "ঢাকার ভেতরে", "charge": 150 },
+    { "id": "bogura", "division": "রাজশাহী", "district": "বগুড়া", "upazila": "বগুড়া সদর", "group": "ঢাকার বাইরে", "charge": 150 },
+    { "id": "nationwide", "division": "সকল বিভাগ", "district": "সমগ্র বাংলাদেশ", "upazila": "সকল উপজেলা", "group": "ঢাকার বাইরে", "charge": 150 }
+  ],
+  "methods": [
+    { "id": "city", "name": "রংপুর শহর", "description": "রংপুর সদর এলাকায় দ্রুত হোম ডেলিভারি", "eta": "১ কর্মদিবস", "charge": 20, "wholesale": false, "is_active": true },
+    { "id": "all", "name": "সমগ্র বাংলাদেশ", "description": "কুরিয়ারের মাধ্যমে সারা দেশে ডেলিভারি", "eta": "২–৪ কর্মদিবস", "charge": 150, "wholesale": false, "is_active": true },
+    { "id": "pickup", "name": "শোরুম থেকে সংগ্রহ", "description": "নিকটস্থ শোরুম থেকে সরাসরি সংগ্রহ", "eta": "একই দিন", "charge": 0, "wholesale": false, "is_active": true },
+    { "id": "ws_farm", "name": "খামার থেকে সংগ্রহ (পাইকারি)", "description": "সরাসরি খামার থেকে সংগ্রহ", "eta": "অগ্রিমের ৩ দিনের মধ্যে", "charge": 0, "wholesale": true, "is_active": true },
+    { "id": "ws_truck", "name": "হোম ডেলিভারি / ট্রাকে পরিবহন (পাইকারি)", "description": "চার্জ ফোনে নিশ্চিত করা হবে", "eta": "আলোচনা সাপেক্ষ", "charge": null, "wholesale": true, "is_active": true }
+  ],
+  "couriers": [
+    { "id": 1, "name": "Steadfast Courier", "phone": "09678-045045", "tracking_url": "https://steadfast.com.bd/t/{tracking}", "is_active": true },
+    { "id": 2, "name": "Pathao Courier", "phone": "09610-003030", "tracking_url": "https://merchant.pathao.com/tracking?consignment_id={tracking}", "is_active": true },
+    { "id": 3, "name": "Sundarban Courier", "phone": "01711-000000", "tracking_url": "https://sundarbancourierltd.com/?track={tracking}", "is_active": true }
+  ]
+}

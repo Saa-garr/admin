@@ -1,0 +1,56 @@
+{
+  "site_name": "তাইয়্যিব বাজার",
+  "tagline": "One Place | Four Brands | Endless Possibilities",
+  "logo": "assets/img/logo.jpg",
+  "favicon": "assets/img/logo-icon.png",
+  "language": "bn",
+  "currency": "BDT",
+  "currency_symbol": "৳",
+  "timezone": "Asia/Dhaka",
+  "phone": "01518955440",
+  "whatsapp": "8801518955440",
+  "email": "info@tayyibagro.com",
+  "address": "পশ্চিম খাসবাগ, সাতমাথা, রংপুর সদর, রংপুর",
+  "map_url": "https://maps.app.goo.gl/Ja5ukaxTzeKrp4rx9",
+  "site_url": "https://www.tayyibagro.com/",
+  "qr_data": false,
+  "social": [
+    { "id": "fb", "name": "Facebook", "url": "https://facebook.com/tayyibbazar" },
+    { "id": "ig", "name": "Instagram", "url": "https://instagram.com/tayyibbazar" },
+    { "id": "tw", "name": "Twitter/X", "url": "https://x.com/tayyibbazar" },
+    { "id": "yt", "name": "YouTube", "url": "https://youtube.com/@tayyibbazar" }
+  ],
+  "seo": {
+    "meta_title": "তাইয়্যিব বাজার | খাঁটি কৃষিপণ্য, স্টেশনারি, ইসলামিক লাইফস্টাইল ও টেক",
+    "meta_description": "One Place | Four Brands | Endless Possibilities — তাইয়্যিব এগ্রো, খাতা-কলম, নূর লিবাস ও তাইয়্যিব টেক।",
+    "og_image": "assets/img/logo.jpg",
+    "tracking_id": "G-TAYYIB2026"
+  },
+  "maintenance_mode": false,
+  "maintenance_message": "সাইট আপগ্রেডের কাজ চলছে। খুব শীঘ্রই ফিরে আসছি।",
+  "maintenance_ips": ["127.0.0.1"],
+  "shop_settings": {
+    "per_page": 12,
+    "desktop_cols": 4,
+    "mobile_cols": 2,
+    "default_sort": "popular",
+    "enable_filters": true,
+    "show_discount_badge": true,
+    "show_new_badge": true,
+    "show_stock_count": true,
+    "show_related": true,
+    "show_you_may_like": true,
+    "product_tabs_order": ["description", "specs", "reviews"],
+    "show_whatsapp_order": true
+  },
+  "search_settings": {
+    "popular_keywords": ["গাওয়া ঘি", "খেজুর গুড়", "মিনিকেট চাল", "দেশি ডিম", "আবায়া", "পাঞ্জাবি", "জায়নামাজ", "ক্যালকুলেটর", "জ্যামিতি বক্স", "আতর"],
+    "suggest_max": 6,
+    "synonyms": [
+      { "a": "ঘি", "b": "গাওয়া ঘি" },
+      { "a": "গুড়", "b": "পাটালি" },
+      { "a": "আবায়া", "b": "বোরকা" }
+    ],
+    "searchable": { "products": true, "categories": true, "brands": true }
+  }
+}

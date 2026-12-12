@@ -1,0 +1,362 @@
+/* কার্ড, StatCard, MiniStat, স্ট্যাটাস ব্যাজ, অবতার, প্রগ্রেস বার ও টাইমলাইন */
+
+.tb-card {
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: var(--card-r);
+  box-shadow: var(--card-shadow);
+  padding: var(--sp-5);
+  min-width: 0;
+}
+
+.tb-card--compact {
+  padding: var(--sp-4);
+}
+
+.tb-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+  flex-wrap: wrap;
+}
+
+.tb-card-title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-head);
+}
+
+.tb-card-sub {
+  font-size: var(--fs-xs);
+  color: var(--mu);
+}
+
+/* স্ট্যাটাস ব্যাজ — অধ্যায় ৭.৩ অনুযায়ী একক রঙের নিয়ম */
+.tb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px 10px;
+  border-radius: var(--r-full);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.tb-badge--ok {
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+
+.tb-badge--warn {
+  background: var(--warn-bg);
+  color: #8c6504;
+}
+
+[data-theme="dark"] .tb-badge--warn {
+  color: #f3c44b;
+}
+
+.tb-badge--info {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+[data-theme="dark"] .tb-badge--info {
+  color: #7ab8ff;
+}
+
+.tb-badge--err {
+  background: var(--err-bg);
+  color: var(--err);
+}
+
+.tb-badge--neutral {
+  background: var(--neutral-bg);
+  color: var(--neutral);
+}
+
+.tb-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--r-full);
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+/* StatCard */
+.tb-stat-card {
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: var(--card-r);
+  box-shadow: var(--card-shadow);
+  padding: var(--sp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  transition: border-color var(--t-fast) var(--ez), transform var(--t-fast) var(--ez);
+}
+
+.tb-stat-card:hover {
+  border-color: var(--g2);
+}
+
+.tb-stat-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.tb-stat-label {
+  font-size: var(--fs-sm);
+  color: var(--mu);
+  font-weight: 500;
+}
+
+.tb-stat-val {
+  font-family: var(--font-head);
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-head);
+  color: var(--tx);
+  margin-top: var(--sp-1);
+}
+
+.tb-stat-ic {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-md);
+  background: var(--ok-bg);
+  color: var(--g);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tb-stat-ic--gold {
+  background: var(--warn-bg);
+  color: var(--gold);
+}
+
+.tb-stat-ic--info {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+.tb-stat-ic--err {
+  background: var(--err-bg);
+  color: var(--err);
+}
+
+.tb-stat-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+}
+
+.tb-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.tb-trend--up { color: var(--ok); }
+.tb-trend--down { color: var(--err); }
+
+/* MiniStat */
+.tb-mini-stat {
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: var(--card-r);
+  padding: var(--sp-3) var(--sp-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  transition: border-color var(--t-fast) var(--ez), background var(--t-fast) var(--ez);
+  text-align: left;
+  width: 100%;
+}
+
+a.tb-mini-stat:hover,
+button.tb-mini-stat:hover {
+  border-color: var(--g2);
+  background: var(--surface-hover);
+}
+
+.tb-mini-stat-label {
+  font-size: var(--fs-xs);
+  color: var(--mu);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tb-mini-stat-val {
+  font-family: var(--font-head);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--tx);
+}
+
+.tb-alert-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-full);
+  background: var(--err);
+  display: inline-block;
+}
+
+/* প্রগ্রেস বার */
+.tb-progress {
+  width: 100%;
+  height: 8px;
+  background: var(--surface-2);
+  border-radius: var(--r-full);
+  overflow: hidden;
+}
+
+.tb-progress-fill {
+  height: 100%;
+  background: var(--g2);
+  border-radius: var(--r-full);
+  transition: width var(--t) var(--ez);
+}
+
+.tb-progress-fill--gold { background: var(--gold); }
+.tb-progress-fill--err { background: var(--err); }
+
+/* অবতার */
+.tb-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--r-full);
+  background: var(--ok-bg);
+  color: var(--g);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--bd);
+}
+
+.tb-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Key-Value তালিকা */
+.tb-kv-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.tb-kv-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+  border-bottom: 1px dashed var(--bd);
+  font-size: var(--fs-sm);
+}
+
+.tb-kv-row:last-child {
+  border-bottom: 0;
+}
+
+.tb-kv-k {
+  color: var(--mu);
+}
+
+.tb-kv-v {
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* টাইমলাইন (অর্ডার ধাপ ও ইতিহাস) */
+.tb-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.tb-tl-item {
+  position: relative;
+  display: flex;
+  gap: var(--sp-3);
+  padding-bottom: var(--sp-3);
+}
+
+.tb-tl-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 28px;
+  bottom: 0;
+  width: 2px;
+  background: var(--bd);
+}
+
+.tb-tl-item.is-done:not(:last-child)::before {
+  background: var(--g2);
+}
+
+.tb-tl-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-full);
+  background: var(--surface-2);
+  border: 2px solid var(--bd);
+  color: var(--mu);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.tb-tl-item.is-done .tb-tl-dot {
+  background: var(--ok-bg);
+  border-color: var(--g2);
+  color: var(--g);
+}
+
+.tb-tl-item.is-current .tb-tl-dot {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #ffffff;
+}
+
+.tb-tl-item.is-err .tb-tl-dot {
+  background: var(--err-bg);
+  border-color: var(--err);
+  color: var(--err);
+}
+
+.tb-tl-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.tb-tl-title {
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.tb-tl-meta {
+  font-size: var(--fs-xs);
+  color: var(--mu);
+}

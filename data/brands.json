@@ -1,0 +1,83 @@
+[
+  {
+    "id": "agro",
+    "name": "তাইয়্যিব এগ্রো",
+    "name_en": "Tayyib Agro",
+    "slug": "agro",
+    "kind": "shop",
+    "category_label": "কৃষি ও খাদ্যপণ্য",
+    "description": "খাঁটি দুগ্ধজাত পণ্য, ডিম, খেজুর-গুড় ও খামারের পশুসম্পদ — বিশ্বস্ত মান ও তাজা স্বাদের সমাহার।",
+    "logo": "assets/img/brands/agro.png",
+    "cover": "assets/img/banners/slide-agro.jpg",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "address": "পশ্চিম খাসবাগ, সাতমাথা, রংপুর সদর, রংপুর",
+    "groups": [
+      { "t": "দুগ্ধজাত ও ডিম", "i": ["খাঁটি গাওয়া ঘি", "দেশি মুরগির ডিম", "গরুর দুধ"] },
+      { "t": "পাইকারি কৃষি", "i": ["সাহিওয়াল ষাঁড়", "ব্ল্যাক বেঙ্গল খাসি", "মিনিকেট চাল"] }
+    ],
+    "order": 1,
+    "is_active": true
+  },
+  {
+    "id": "khata",
+    "name": "খাতা-কলম",
+    "name_en": "Khata Kolom",
+    "slug": "khata",
+    "kind": "items",
+    "category_label": "স্টেশনারি ও ইঞ্জিনিয়ারিং সামগ্রী",
+    "description": "পড়াশোনা ও পেশাগত কাজের জন্য মানসম্মত স্টেশনারি এবং আর্কিটেকচার-ইঞ্জিনিয়ারিং ড্রয়িং সামগ্রী, এক ঠিকানায়।",
+    "logo": "assets/img/brands/khata.png",
+    "cover": "assets/img/banners/slide-khata.jpg",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "address": "রংপুর শোরুম",
+    "groups": [
+      { "t": "স্টেশনারি", "i": ["খাতা ও নোটবুক", "বলপেন ও পেন্সিল", "জ্যামিতি বক্স", "সায়েন্টিফিক ক্যালকুলেটর"] },
+      { "t": "আর্কিটেকচার ও ইঞ্জিনিয়ারিং সামগ্রী", "i": ["ড্রয়িং পেন্সিল সেট", "টি-স্কয়ার (T-Square)", "কম্পাস ও ডিভাইডার"] }
+    ],
+    "order": 2,
+    "is_active": true
+  },
+  {
+    "id": "noor",
+    "name": "নূর লিবাস",
+    "name_en": "Noor Libas",
+    "slug": "noor",
+    "kind": "items",
+    "category_label": "ইসলামিক পোশাক ও সামগ্রী",
+    "description": "শালীন ও রুচিশীল ইসলামিক পোশাকের পাশাপাশি আতর, তসবিহ, জায়নামাজসহ প্রয়োজনীয় ইসলামিক সামগ্রীর বিশ্বস্ত সংগ্রহ।",
+    "logo": "assets/img/brands/noor.png",
+    "cover": "assets/img/banners/slide-noor.jpg",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "address": "ঢাকা শোরুম",
+    "groups": [
+      { "t": "মেয়েদের পোশাক", "i": ["মেয়েদের আবায়া", "মেয়েদের নেকাব", "মেয়েদের হিজাব"] },
+      { "t": "পুরুষদের পোশাক", "i": ["পুরুষদের পাঞ্জাবি", "জুব্বা", "নামাজের টুপি"] },
+      { "t": "ইসলামিক সামগ্রী", "i": ["আতর", "তসবিহ", "জায়নামাজ", "ইসলামিক বই"] }
+    ],
+    "order": 3,
+    "is_active": true
+  },
+  {
+    "id": "tech",
+    "name": "তাইয়্যিব টেক",
+    "name_en": "Tayyib Tech",
+    "slug": "tech",
+    "kind": "services",
+    "category_label": "আইটি ও ডিজিটাল সার্ভিস",
+    "description": "ফেসবুক ও গুগল অ্যাডস, ওয়েবসাইট তৈরি এবং ডিজিটাল মার্কেটিংয়ে আপনার ব্যবসাকে অনলাইনে এগিয়ে নেওয়ার নির্ভরযোগ্য সঙ্গী।",
+    "logo": "assets/img/brands/tech.png",
+    "cover": "assets/img/banners/art-tech.jpg",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "address": "রংপুর ও অনলাইন",
+    "groups": [
+      { "t": "মার্কেটিং", "i": ["Facebook Ads", "Google Ads", "Digital Marketing"] },
+      { "t": "ওয়েব ও ডকুমেন্ট", "i": ["Web Services", "Document Services"] }
+    ],
+    "order": 4,
+    "is_active": true
+  }
+]

@@ -1,0 +1,217 @@
+/* তাইয়্যিব বাজার অ্যাডমিন — বেস রিসেট, বাংলা টাইপোগ্রাফি, ফোকাস ও সাধারণ ইউটিলিটি */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--fs-base);
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  font-size: var(--fs-base);
+  line-height: var(--lh);
+  color: var(--tx);
+  background: var(--bg);
+  letter-spacing: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  font-weight: var(--fw-head);
+  line-height: 1.35;
+  color: var(--tx);
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  letter-spacing: 0;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* ফোকাস রিং সবসময় দৃশ্যমান */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* স্ক্রিন রিডার ও অ্যাক্সেসিবিলিটি */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: var(--sp-4);
+  z-index: var(--z-toast);
+  background: var(--g);
+  color: #ffffff;
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--r-md);
+  font-weight: 600;
+  transition: top var(--t-fast) var(--ez);
+}
+
+.skip-link:focus {
+  top: var(--sp-4);
+}
+
+/* Lucide আইকন সিস্টেম */
+.tb-ic {
+  width: var(--ic-size);
+  height: var(--ic-size);
+  stroke-width: var(--ic-stroke);
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.tb-ic--sm {
+  width: calc(var(--ic-size) * 0.8);
+  height: calc(var(--ic-size) * 0.8);
+}
+
+.tb-ic--lg {
+  width: calc(var(--ic-size) * 1.25);
+  height: calc(var(--ic-size) * 1.25);
+}
+
+.tb-ic--xl {
+  width: calc(var(--ic-size) * 1.8);
+  height: calc(var(--ic-size) * 1.8);
+}
+
+/* সেকশন শিরোনাম — ফ্রন্টএন্ডের h2.sec এর সাথে হুবহু মিল */
+.tb-sec-title {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-head);
+  color: var(--tx);
+  position: relative;
+  display: inline-block;
+}
+
+.tb-sec-title::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background: var(--gold);
+  margin-top: var(--sp-1);
+  border-radius: var(--r-full);
+}
+
+/* পণ্যের/টেক্সটের বাংলা লাইন ক্ল্যাম্প ও নিরাপদ র‍্যাপ */
+.tb-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.tb-wrap-anywhere {
+  overflow-wrap: anywhere;
+}
+
+.tb-num {
+  font-variant-numeric: tabular-nums;
+}
+
+.tb-muted {
+  color: var(--mu);
+}
+
+.tb-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: var(--fs-sm);
+}
+
+/* স্পেসিং ও ফ্লেক্স ইউটিলিটি */
+.tb-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.tb-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.tb-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.tb-hidden {
+  display: none !important;
+}
+
+/* মোশন কমানো */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "name": "তানভীর আহমেদ",
+      "email": "tanvir@tayyibagro.com",
+      "phone": "01518955440",
+      "role_id": "super_admin",
+      "is_active": true,
+      "last_login": "2026-11-30T09:15:00+06:00"
+    },
+    {
+      "id": 2,
+      "name": "রাশেদুল করিম",
+      "email": "rashed@tayyibagro.com",
+      "phone": "01711889900",
+      "role_id": "order_manager",
+      "is_active": true,
+      "last_login": "2026-11-30T08:40:00+06:00"
+    },
+    {
+      "id": 3,
+      "name": "সুমাইয়া ইসলাম",
+      "email": "sumaiya@tayyibagro.com",
+      "phone": "01812334455",
+      "role_id": "content_manager",
+      "is_active": true,
+      "last_login": "2026-11-29T18:10:00+06:00"
+    }
+  ],
+  "sessions": [
+    { "id": 1, "admin": "তানভীর আহমেদ", "device": "Chrome / Windows 11", "ip": "103.112.44.18", "location": "রংপুর", "active_at": "এখন সক্রিয়", "current": true },
+    { "id": 2, "admin": "রাশেদুল করিম", "device": "Edge / Windows 10", "ip": "103.112.44.19", "location": "রংপুর", "active_at": "২৫ মিনিট আগে", "current": false },
+    { "id": 3, "admin": "সুমাইয়া ইসলাম", "device": "Safari / iPhone", "ip": "103.112.44.22", "location": "ঢাকা", "active_at": "গতকাল", "current": false }
+  ]
+}

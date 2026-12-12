@@ -1,0 +1,51 @@
+{
+  "colors": {
+    "--g": "#14573a",
+    "--g2": "#2e9b4f",
+    "--gold": "#c8940f",
+    "--bg": "#f7f9f4",
+    "--sb-bg": "#0f2a1e",
+    "--ok": "#2e9b4f",
+    "--warn": "#c8940f",
+    "--err": "#d9381e"
+  },
+  "font": {
+    "family": "Hind Siliguri",
+    "baseSize": 15,
+    "headWeight": 700
+  },
+  "button": {
+    "radius": 8,
+    "size": "md",
+    "primaryColor": "#c8940f"
+  },
+  "icon": {
+    "size": 20,
+    "stroke": 2
+  },
+  "layout": {
+    "sidebar": "expanded",
+    "sidebarSide": "left",
+    "density": "comfortable",
+    "contentWidth": "full",
+    "cardRadius": 12,
+    "cardShadow": "soft"
+  },
+  "labels": {
+    "brand.name": "তাইয়্যিব বাজার",
+    "brand.subtitle": "অ্যাডমিন প্যানেল",
+    "footer.copy": "© ২০২৬ তাইয়্যিব বাজার · অ্যাডমিন ড্যাশবোর্ড v1.0",
+    "footer.support": "সাপোর্ট ও সহায়িকা"
+  },
+  "topbar": {
+    "showSearch": true,
+    "showQuickAdd": true,
+    "showThemeBtn": true,
+    "showNotifications": true,
+    "showProfile": true
+  },
+  "footer": {
+    "visible": true
+  },
+  "mode": "light"
+}

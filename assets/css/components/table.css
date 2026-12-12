@@ -1,0 +1,250 @@
+/* DataTable, ফিল্টার চিপ, বাল্ক বার, পেজিনেশন ও মোবাইল কার্ড-লিস্ট */
+
+.tb-dt-wrap {
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: var(--card-r);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+}
+
+.tb-dt-top {
+  padding: var(--sp-3) var(--sp-4);
+  border-bottom: 1px solid var(--bd);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.tb-dt-search {
+  position: relative;
+  flex: 1;
+  min-width: 210px;
+  max-width: 340px;
+}
+
+.tb-dt-search .tb-input {
+  padding-left: 36px;
+  min-height: 40px;
+}
+
+.tb-dt-search-ic {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--mu);
+  pointer-events: none;
+}
+
+.tb-dt-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.tb-dt-chips {
+  padding: var(--sp-2) var(--sp-4);
+  border-bottom: 1px solid var(--bd);
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  flex-wrap: wrap;
+}
+
+.tb-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: var(--r-full);
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+}
+
+.tb-filter-chip button {
+  color: var(--mu);
+  display: inline-flex;
+}
+
+.tb-filter-chip button:hover {
+  color: var(--err);
+}
+
+.tb-dt-bulk {
+  padding: var(--sp-2) var(--sp-4);
+  background: var(--ok-bg);
+  border-bottom: 1px solid var(--g2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+}
+
+.tb-dt-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tb-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tb-table th {
+  position: sticky;
+  top: 0;
+  background: var(--surface-2);
+  color: var(--tx);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  padding: var(--sp-3) var(--sp-3);
+  border-bottom: 1px solid var(--bd);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.tb-table td {
+  height: var(--row-h);
+  padding: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--bd);
+  font-size: var(--fs-sm);
+  vertical-align: middle;
+}
+
+.tb-table tbody tr:hover {
+  background: var(--surface-hover);
+}
+
+.tb-table tbody tr.is-selected {
+  background: var(--ok-bg);
+}
+
+.tb-sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 700;
+  color: inherit;
+}
+
+.tb-sort-btn.is-active {
+  color: var(--g);
+}
+
+.tb-dt-cell-thumb {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--r-sm);
+  object-fit: cover;
+  border: 1px solid var(--bd);
+  background: var(--surface-2);
+}
+
+.tb-dt-foot {
+  padding: var(--sp-3) var(--sp-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  flex-wrap: wrap;
+  font-size: var(--fs-xs);
+  color: var(--mu);
+}
+
+.tb-pagination {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+}
+
+.tb-page-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--bd);
+  background: var(--surface);
+  color: var(--tx);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tb-page-btn:hover:not(:disabled) {
+  border-color: var(--g);
+  background: var(--surface-2);
+}
+
+.tb-page-btn.is-active {
+  background: var(--g);
+  border-color: var(--g);
+  color: #ffffff;
+}
+
+.tb-page-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* মোবাইলে টেবিল → কার্ড-লিস্ট */
+.tb-dt-cards {
+  display: none;
+  flex-direction: column;
+  gap: var(--sp-3);
+  padding: var(--sp-3);
+}
+
+.tb-dt-card {
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+  padding: var(--sp-3);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.tb-dt-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.tb-dt-card-main {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  min-width: 0;
+  flex: 1;
+}
+
+.tb-dt-card-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-2);
+  font-size: var(--fs-xs);
+  padding-top: var(--sp-2);
+  border-top: 1px dashed var(--bd);
+}
+
+@media (max-width: 767px) {
+  .tb-dt-scroll {
+    display: none;
+  }
+
+  .tb-dt-cards {
+    display: flex;
+  }
+}

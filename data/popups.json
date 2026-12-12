@@ -1,0 +1,54 @@
+{
+  "enabled": true,
+  "trigger": "delay",
+  "delay_ms": 800,
+  "frequency": "session",
+  "skip_pages": ["cart", "checkout"],
+  "slides": [
+    {
+      "id": 1,
+      "badge": "স্বাগতম অফার",
+      "title1": "কুপন কোড",
+      "title2": "১০% ছাড়",
+      "subtitle": "চেকআউটে কোডটি ব্যবহার করে সাশ্রয় করুন",
+      "coupon_code": "WELCOME10",
+      "btn_text": "কেনাকাটা শুরু করুন",
+      "link": "shop.html",
+      "bg_img": "assets/img/popup/popup-bg-welcome.jpg",
+      "overlay_color": "#14573a",
+      "starts_at": "2026-11-01",
+      "ends_at": "2026-12-31",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "badge": "তাইয়্যিব এগ্রো",
+      "title1": "খাঁটি দুগ্ধজাত ও",
+      "title2": "তাজা খামারজাত পণ্য",
+      "subtitle": "সরাসরি খামার থেকে আপনার দরজায়",
+      "coupon_code": "",
+      "btn_text": "এখনই কিনুন",
+      "link": "shop.html?cat=dairy",
+      "bg_img": "assets/img/popup/popup-bg-noor.jpg",
+      "overlay_color": "#0f4a31",
+      "starts_at": "2026-11-01",
+      "ends_at": "2026-12-31",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "badge": "পাইকারি অফার",
+      "title1": "গরু, ছাগল, ধান, চাল",
+      "title2": "সরাসরি খামার থেকে",
+      "subtitle": "পাইকারি ক্রেতাদের জন্য সেরা দামে",
+      "coupon_code": "",
+      "btn_text": "পাইকারি দেখুন",
+      "link": "shop.html?cat=wholesale",
+      "bg_img": "assets/img/popup/popup-bg-khata.jpg",
+      "overlay_color": "#0b2a22",
+      "starts_at": "2026-11-01",
+      "ends_at": "2026-12-31",
+      "is_active": true
+    }
+  ]
+}

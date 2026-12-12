@@ -1,0 +1,28 @@
+{
+  "menu": [
+    { "id": 1, "label": "হোম", "url": "index.html", "new_tab": false, "visible": true, "children": [] },
+    { "id": 2, "label": "পাইকারি পণ্য", "url": "shop.html?cat=wholesale", "new_tab": false, "visible": true, "children": [{ "label": "গরু ও ছাগল", "url": "shop.html?cat=wholesale&sub=cow" }, { "label": "ধান ও চাল", "url": "shop.html?cat=wholesale&sub=paddy" }] },
+    { "id": 3, "label": "দুগ্ধজাত ও ডিম", "url": "shop.html?cat=dairy", "new_tab": false, "visible": true, "children": [] },
+    { "id": 4, "label": "খাতা-কলম", "url": "brand.html?b=khata", "new_tab": false, "visible": true, "children": [] },
+    { "id": 5, "label": "নূর লিবাস", "url": "brand.html?b=noor", "new_tab": false, "visible": true, "children": [] },
+    { "id": 6, "label": "তাইয়্যিব টেক", "url": "brand.html?b=tech", "new_tab": false, "visible": true, "children": [] },
+    { "id": 7, "label": "আমাদের লক্ষ্য", "url": "mission.html", "new_tab": false, "visible": true, "children": [] },
+    { "id": 8, "label": "যোগাযোগ", "url": "contact.html", "new_tab": false, "visible": true, "children": [] },
+    { "id": 9, "label": "FAQ", "url": "faq.html", "new_tab": false, "visible": true, "children": [] }
+  ],
+  "promo_bar": {
+    "enabled": true,
+    "text": "স্বাগতম! প্রথম অর্ডারে WELCOME10 কোডে ১০% ছাড় পান।",
+    "link": "shop.html"
+  },
+  "footer": {
+    "description": "তাইয়্যিব বাজার একটি ই-কমার্স প্ল্যাটফর্ম। কৃষি ও খাদ্যপণ্য, স্টেশনারি, ইসলামিক পোশাক ও ডিজিটাল সার্ভিস, সবকিছু এক জায়গায়।",
+    "copyright": "© ২০২৬ তাইয়্যিব বাজার। সর্বস্বত্ব সংরক্ষিত।",
+    "newsletter_enabled": true,
+    "newsletter_title": "নতুন অফার ও আপডেট পেতে সাবস্ক্রাইব করুন",
+    "groups": [
+      { "title": "ক্যাটাগরি অনুযায়ী", "links": [{ "label": "পাইকারি পণ্য", "url": "shop.html?cat=wholesale" }, { "label": "দুগ্ধজাত ও ডিম", "url": "shop.html?cat=dairy" }, { "label": "খেজুর ও গুড়", "url": "shop.html?cat=gur" }] },
+      { "title": "নীতিমালা", "links": [{ "label": "রিফান্ড পলিসি", "url": "refund.html" }, { "label": "এক্সচেঞ্জ পলিসি", "url": "exchange.html" }, { "label": "গোপনীয়তা নীতি", "url": "privacy.html" }, { "label": "শর্তাবলী", "url": "terms.html" }] }
+    ]
+  }
+}

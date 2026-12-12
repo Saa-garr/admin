@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rangpur",
+    "name": "রংপুর শোরুম",
+    "type": "showroom",
+    "address": "সাতমাথা, রংপুর সদর, রংপুর",
+    "district": "রংপুর",
+    "upazila": "রংপুর সদর",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "hours": "সকাল ৯টা – রাত ৯টা",
+    "map_url": "https://maps.app.goo.gl/Ja5ukaxTzeKrp4rx9",
+    "image": "assets/img/logo.jpg",
+    "is_pickup": true,
+    "is_active": true
+  },
+  {
+    "id": "dhaka",
+    "name": "ঢাকা শোরুম",
+    "type": "showroom",
+    "address": "মিরপুর ১০, ঢাকা",
+    "district": "ঢাকা",
+    "upazila": "মিরপুর",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "hours": "সকাল ১০টা – রাত ৯টা",
+    "map_url": "",
+    "image": "assets/img/logo.jpg",
+    "is_pickup": true,
+    "is_active": true
+  },
+  {
+    "id": "bogura",
+    "name": "বগুড়া শোরুম",
+    "type": "showroom",
+    "address": "সাতমাথা রোড, বগুড়া সদর",
+    "district": "বগুড়া",
+    "upazila": "বগুড়া সদর",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "hours": "সকাল ৯টা – রাত ৮টা",
+    "map_url": "",
+    "image": "assets/img/logo.jpg",
+    "is_pickup": true,
+    "is_active": true
+  },
+  {
+    "id": "farm",
+    "name": "রংপুর খামার",
+    "type": "farm",
+    "address": "পশ্চিম খাসবাগ, সাতমাথা, রংপুর সদর, রংপুর",
+    "district": "রংপুর",
+    "upazila": "রংপুর সদর",
+    "phone": "01518955440",
+    "whatsapp": "8801518955440",
+    "hours": "সকাল ৭টা – সন্ধ্যা ৬টা",
+    "map_url": "https://maps.app.goo.gl/Ja5ukaxTzeKrp4rx9",
+    "image": "assets/img/products/cow.jpg",
+    "is_pickup": true,
+    "is_active": true
+  }
+]

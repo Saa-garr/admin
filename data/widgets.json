@@ -1,0 +1,15 @@
+[
+  { "id": "quick_actions", "title": "দ্রুত অ্যাকশন বার", "visible": true, "cols": 12, "order": 1 },
+  { "id": "kpi_stats", "title": "প্রধান পরিসংখ্যান (আয়, অর্ডার, পণ্য, গ্রাহক)", "visible": true, "cols": 12, "order": 2 },
+  { "id": "order_status_mini", "title": "অর্ডার অবস্থা সারাংশ", "visible": true, "cols": 12, "order": 3 },
+  { "id": "alert_mini", "title": "স্টক ও কুপন সারাংশ", "visible": true, "cols": 12, "order": 4 },
+  { "id": "sales_overview_chart", "title": "বিক্রয় ওভারভিউ চার্ট", "visible": true, "cols": 8, "order": 5 },
+  { "id": "brand_sales_donut", "title": "ব্র্যান্ড অনুযায়ী বিক্রয়", "visible": true, "cols": 4, "order": 6 },
+  { "id": "recent_orders", "title": "সাম্প্রতিক অর্ডার", "visible": true, "cols": 8, "order": 7 },
+  { "id": "top_products", "title": "সর্বাধিক বিক্রিত পণ্য", "visible": true, "cols": 4, "order": 8 },
+  { "id": "period_report", "title": "মাসিক ও বার্ষিক রিপোর্ট", "visible": true, "cols": 12, "order": 9 },
+  { "id": "low_stock_list", "title": "কম স্টকের তালিকা", "visible": true, "cols": 6, "order": 10 },
+  { "id": "pending_payments", "title": "পেন্ডিং পেমেন্ট ভেরিফিকেশন (বিকাশ TrxID)", "visible": true, "cols": 6, "order": 11 },
+  { "id": "unread_messages", "title": "অপঠিত মেসেজ", "visible": true, "cols": 6, "order": 12 },
+  { "id": "wholesale_advance", "title": "চলমান পাইকারি অগ্রিম (মূল্য-লক)", "visible": true, "cols": 6, "order": 13 }
+]

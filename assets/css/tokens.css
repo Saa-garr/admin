@@ -1,0 +1,124 @@
+/* তাইয়্যিব বাজার অ্যাডমিন ড্যাশবোর্ড — ডিজাইন টোকেন (রং, ফন্ট, মাপ, মোশন ও স্তরের একমাত্র উৎস) */
+
+:root {
+  /* ── ব্র্যান্ড (বিদ্যমান ফ্রন্টএন্ডের সাথে এক) ── */
+  --g: #14573a;
+  --g2: #2e9b4f;
+  --gold: #c8940f;
+  --bg: #f7f9f4;
+  --tx: #1d2b24;
+  --mu: #6b7a72;
+  --bd: #e3e8e1;
+  --red: #d9381e;
+
+  /* ── ড্যাশবোর্ড সম্প্রসারণ ── */
+  --surface: #ffffff;            /* কার্ড/প্যানেল */
+  --surface-2: #f1f5ee;          /* টেবিল হেডার, ইনপুট ফিল */
+  --surface-hover: #edf4ea;      /* টেবিল/তালিকার হোভার */
+  --sb-bg: #0f2a1e;              /* সাইডবার (--g থেকে গাঢ়) */
+  --sb-bg-hover: #16382a;
+  --sb-tx: #d8e6dc;
+  --sb-mu: #7f9a8a;              /* গ্রুপ লেবেল */
+  --sb-bd: rgba(216, 230, 220, 0.12);
+  --sb-active-bg: var(--gold);
+  --sb-active-tx: #ffffff;
+  --focus: #2e9b4f55;            /* focus ring */
+  --overlay: rgba(11, 24, 18, 0.52);
+
+  /* ── সেমান্টিক/স্ট্যাটাস ── */
+  --ok: var(--g2);
+  --ok-bg: #e6f4ea;
+  --warn: var(--gold);
+  --warn-bg: #fbf1d6;
+  --err: var(--red);
+  --err-bg: #fbe5e0;
+  --info: #2b6cb0;
+  --info-bg: #e4eefa;
+  --neutral: #6b7a72;
+  --neutral-bg: #eef1ec;
+
+  /* ── টাইপোগ্রাফি ── */
+  --font: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  --font-head: 'Noto Sans Bengali', 'Hind Siliguri', system-ui, sans-serif;
+  --fs-xs: 12px;
+  --fs-sm: 13.5px;
+  --fs-md: 15px;
+  --fs-lg: 18px;
+  --fs-xl: 22px;
+  --fs-2xl: clamp(24px, 3.2vw, 32px);
+  --fs-base: var(--fs-md);
+  --fw-head: 700;
+  --lh: 1.6;
+
+  /* ── স্পেসিং (৪px গ্রিড) ── */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* ── আকৃতি ── */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+  --r-full: 999px;
+  --btn-r: var(--r-md);
+  --btn-py: 10px;
+  --btn-px: 20px;
+  --btn-primary-bg: var(--gold);
+  --card-r: var(--r-lg);
+  --shadow-1: 0 1px 3px #14573a0f, 0 8px 18px #14573a0b;
+  --shadow-2: 0 2px 6px #14573a14, 0 14px 28px #14573a18;
+  --card-shadow: var(--shadow-1);
+
+  /* ── আইকন ও ঘনত্ব ── */
+  --ic-size: 20px;
+  --ic-stroke: 2;
+  --row-h: 56px;
+
+  /* ── লেআউট ── */
+  --sb-w: 264px;                 /* সাইডবার খোলা */
+  --sb-w-mini: 72px;             /* সাইডবার ছোট (শুধু আইকন) */
+  --topbar-h: 64px;
+  --bottomnav-h: 64px;
+  --content-max: 1440px;
+
+  /* ── মোশন ── */
+  --ez: cubic-bezier(.4, 0, .2, 1);
+  --t-fast: 120ms;
+  --t: 200ms;
+
+  /* ── Z-index স্তর ── */
+  --z-sticky: 20;
+  --z-drawer: 40;
+  --z-modal: 60;
+  --z-toast: 80;
+}
+
+/* ডার্ক মোড (টোকেন পাল্টালেই চলে) */
+[data-theme="dark"] {
+  --bg: #0b1812;
+  --surface: #112419;
+  --surface-2: #17301f;
+  --surface-hover: #1d3b27;
+  --tx: #e7f0ea;
+  --mu: #8fa89a;
+  --bd: #21402f;
+  --sb-bg: #08140e;
+  --sb-bg-hover: #10261b;
+  --ok-bg: #153924;
+  --warn-bg: #3b2d0d;
+  --err-bg: #3e1915;
+  --info-bg: #162d47;
+  --neutral-bg: #1e2e24;
+  --shadow-1: 0 1px 3px rgba(0, 0, 0, 0.3), 0 8px 18px rgba(0, 0, 0, 0.24);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.4), 0 14px 28px rgba(0, 0, 0, 0.36);
+}
+
+/* কম্প্যাক্ট ঘনত্ব মোড */
+[data-density="compact"] {
+  --row-h: 40px;
+}

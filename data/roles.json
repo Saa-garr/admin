@@ -1,0 +1,62 @@
+[
+  {
+    "id": "super_admin",
+    "name": "Super Admin",
+    "label": "সুপার অ্যাডমিন",
+    "description": "সম্পূর্ণ সিস্টেম, সেটিংস ও অ্যাডমিন নিয়ন্ত্রণ",
+    "permissions": {
+      "*": ["*"]
+    }
+  },
+  {
+    "id": "admin",
+    "name": "Admin",
+    "label": "অ্যাডমিন",
+    "description": "অ্যাডমিন ও মূল সিস্টেম সেটিংস ছাড়া সব মডিউল",
+    "permissions": {
+      "dashboard": ["view"],
+      "reports": ["view", "export"],
+      "products": ["view", "create", "edit", "delete", "export"],
+      "orders": ["view", "create", "edit", "delete", "export"],
+      "customers": ["view", "create", "edit", "delete", "export"],
+      "coupons": ["view", "create", "edit", "delete"],
+      "content": ["view", "create", "edit", "delete"]
+    }
+  },
+  {
+    "id": "manager",
+    "name": "Manager",
+    "label": "ম্যানেজার",
+    "description": "পণ্য, অর্ডার, গ্রাহক, কুপন ও রিপোর্ট ব্যবস্থাপনা",
+    "permissions": {
+      "dashboard": ["view"],
+      "reports": ["view", "export"],
+      "products": ["view", "create", "edit"],
+      "orders": ["view", "edit", "export"],
+      "customers": ["view", "edit"],
+      "coupons": ["view", "create", "edit"]
+    }
+  },
+  {
+    "id": "order_manager",
+    "name": "Order Manager",
+    "label": "অর্ডার ম্যানেজার",
+    "description": "অর্ডার ও গ্রাহক তথ্য দেখা এবং স্ট্যাটাস হালনাগাদ",
+    "permissions": {
+      "dashboard": ["view"],
+      "orders": ["view", "edit"],
+      "customers": ["view"]
+    }
+  },
+  {
+    "id": "content_manager",
+    "name": "Content Manager",
+    "label": "কনটেন্ট ম্যানেজার",
+    "description": "ওয়েবসাইট কনটেন্ট, ব্যানার, পেজ ও পণ্য সম্পাদনা",
+    "permissions": {
+      "dashboard": ["view"],
+      "products": ["view", "edit"],
+      "content": ["view", "create", "edit"]
+    }
+  }
+]

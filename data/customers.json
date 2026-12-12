@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "name": "আব্দুর রহমান",
+    "phone": "01711223344",
+    "email": "abdur.rahman@example.com",
+    "district": "রংপুর",
+    "upazila": "রংপুর সদর",
+    "orders_count": 6,
+    "total_spent": 14890,
+    "is_active": true,
+    "addresses": [
+      { "id": 1, "label": "বাসা", "district": "রংপুর", "upazila": "রংপুর সদর", "street": "সাতমাথা, রোড ৪", "is_default": true }
+    ],
+    "coupons_used": ["WELCOME10"],
+    "notes": "নিয়মিত ঘি ও পাঞ্জাবি ক্রেতা",
+    "created_at": "2026-08-14T10:00:00+06:00"
+  },
+  {
+    "id": 2,
+    "name": "ফাতিমা তুজ জোহরা",
+    "phone": "01819334455",
+    "email": "fatima@example.com",
+    "district": "ঢাকা",
+    "upazila": "মিরপুর",
+    "orders_count": 3,
+    "total_spent": 8450,
+    "is_active": true,
+    "addresses": [
+      { "id": 1, "label": "বাসা", "district": "ঢাকা", "upazila": "মিরপুর", "street": "সেকশন ১০, ব্লক সি", "is_default": true }
+    ],
+    "coupons_used": [],
+    "notes": "",
+    "created_at": "2026-09-21T15:30:00+06:00"
+  },
+  {
+    "id": 3,
+    "name": "মোঃ কামরুল ইসলাম",
+    "phone": "01912556677",
+    "email": "kamrul.agro@example.com",
+    "district": "রংপুর",
+    "upazila": "রংপুর সদর",
+    "orders_count": 4,
+    "total_spent": 182000,
+    "is_active": true,
+    "addresses": [
+      { "id": 1, "label": "খামার/ব্যবসা", "district": "রংপুর", "upazila": "রংপুর সদর", "street": "পশ্চিম খাসবাগ", "is_default": true }
+    ],
+    "coupons_used": [],
+    "notes": "পাইকারি ক্রেতা (গরু ও চাল)",
+    "created_at": "2026-07-05T09:15:00+06:00"
+  },
+  {
+    "id": 4,
+    "name": "সাইফুল্লাহ খালেদ",
+    "phone": "01614778899",
+    "email": "saifullah@example.com",
+    "district": "রংপুর",
+    "upazila": "রংপুর সদর",
+    "orders_count": 2,
+    "total_spent": 3600,
+    "is_active": true,
+    "addresses": [
+      { "id": 1, "label": "হোস্টেল", "district": "রংপুর", "upazila": "রংপুর সদর", "street": "বেগম রোকেয়া বিশ্ববিদ্যালয় সংলগ্ন", "is_default": true }
+    ],
+    "coupons_used": ["WELCOME10"],
+    "notes": "খাতা-কলমের ক্রেতা",
+    "created_at": "2026-10-12T12:00:00+06:00"
+  },
+  {
+    "id": 5,
+    "name": "নাজমুল হাসান",
+    "phone": "01518112233",
+    "email": "",
+    "district": "বগুড়া",
+    "upazila": "বগুড়া সদর",
+    "orders_count": 1,
+    "total_spent": 1590,
+    "is_active": true,
+    "addresses": [
+      { "id": 1, "label": "বাসা", "district": "বগুড়া", "upazila": "বগুড়া সদর", "street": "সাতমাথা", "is_default": true }
+    ],
+    "coupons_used": [],
+    "notes": "",
+    "created_at": "2026-11-26T09:15:00+06:00"
+  }
+]

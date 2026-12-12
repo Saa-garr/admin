@@ -1,0 +1,408 @@
+/* ফর্ম, ইনপুট, টগল, ট্যাগ ইনপুট, রিচ-টেক্সট ও আপলোডার স্টাইল */
+
+.tb-form-section {
+  background: var(--surface);
+  border: 1px solid var(--bd);
+  border-radius: var(--card-r);
+  box-shadow: var(--card-shadow);
+  padding: var(--sp-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.tb-form-section-head {
+  border-bottom: 1px solid var(--bd);
+  padding-bottom: var(--sp-3);
+}
+
+.tb-form-section-title {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-head);
+}
+
+.tb-form-section-desc {
+  font-size: var(--fs-xs);
+  color: var(--mu);
+}
+
+.tb-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+
+.tb-form-row--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.tb-label {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--tx);
+}
+
+.tb-req {
+  color: var(--err);
+  margin-inline-start: 2px;
+}
+
+.tb-input,
+.tb-textarea,
+.tb-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px var(--sp-3);
+  background: var(--surface-2);
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+  color: var(--tx);
+  font-size: var(--fs-sm);
+  transition: border-color var(--t-fast) var(--ez), background var(--t-fast) var(--ez), box-shadow var(--t-fast) var(--ez);
+}
+
+.tb-textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.tb-input:focus,
+.tb-textarea:focus,
+.tb-select:focus {
+  outline: none;
+  border-color: var(--g2);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+.tb-input:disabled,
+.tb-textarea:disabled,
+.tb-select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tb-field.has-error .tb-input,
+.tb-field.has-error .tb-textarea,
+.tb-field.has-error .tb-select {
+  border-color: var(--err);
+  background: var(--err-bg);
+}
+
+.tb-help {
+  font-size: var(--fs-xs);
+  color: var(--mu);
+}
+
+.tb-error-msg {
+  font-size: var(--fs-xs);
+  color: var(--err);
+  font-weight: 500;
+}
+
+/* ইনপুট গ্রুপ (৳ / স্লাগ / পাসওয়ার্ড) */
+.tb-input-group {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.tb-input-group:focus-within {
+  border-color: var(--g2);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+.tb-input-addon {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--sp-3);
+  background: var(--surface);
+  border-inline-end: 1px solid var(--bd);
+  color: var(--mu);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+}
+
+.tb-input-group .tb-input {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* টগল সুইচ */
+.tb-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  min-height: 44px;
+  user-select: none;
+}
+
+.tb-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.tb-toggle-track {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: var(--r-full);
+  background: var(--bd);
+  transition: background var(--t-fast) var(--ez);
+  flex-shrink: 0;
+}
+
+.tb-toggle-track::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: var(--r-full);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform var(--t-fast) var(--ez);
+}
+
+.tb-toggle input:checked + .tb-toggle-track {
+  background: var(--g2);
+}
+
+.tb-toggle input:checked + .tb-toggle-track::after {
+  transform: translateX(20px);
+}
+
+.tb-toggle input:focus-visible + .tb-toggle-track {
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+/* চেকবক্স ও রেডিও */
+.tb-check,
+.tb-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  min-height: 36px;
+  font-size: var(--fs-sm);
+}
+
+.tb-check input,
+.tb-radio input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--g);
+  cursor: pointer;
+}
+
+/* ট্যাগ ইনপুট */
+.tb-tag-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px var(--sp-2);
+  background: var(--surface-2);
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+}
+
+.tb-tag-box:focus-within {
+  border-color: var(--g2);
+  background: var(--surface);
+  box-shadow: 0 0 0 3px var(--focus);
+}
+
+.tb-tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--r-sm);
+  background: var(--ok-bg);
+  color: var(--g);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.tb-tag-input {
+  flex: 1;
+  min-width: 110px;
+  border: 0;
+  background: transparent;
+  outline: none;
+  font-size: var(--fs-sm);
+}
+
+/* কালার পিকার */
+.tb-color-pick {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.tb-color-swatch {
+  width: 44px;
+  height: 44px;
+  padding: 3px;
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+/* রিচ-টেক্সট এডিটর */
+.tb-rte {
+  border: 1px solid var(--bd);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.tb-rte-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 6px var(--sp-2);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--bd);
+}
+
+.tb-rte-btn {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: var(--r-sm);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--tx);
+}
+
+.tb-rte-btn:hover {
+  background: var(--surface);
+}
+
+.tb-rte-area {
+  min-height: 150px;
+  padding: var(--sp-3);
+  outline: none;
+  font-size: var(--fs-sm);
+  line-height: var(--lh);
+}
+
+/* আপলোডার (একক ও গ্যালারি) */
+.tb-dropzone {
+  border: 2px dashed var(--bd);
+  border-radius: var(--r-lg);
+  padding: var(--sp-5);
+  background: var(--surface-2);
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  transition: border-color var(--t-fast) var(--ez), background var(--t-fast) var(--ez);
+}
+
+.tb-dropzone:hover,
+.tb-dropzone.is-drag {
+  border-color: var(--g2);
+  background: var(--ok-bg);
+}
+
+.tb-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.tb-gallery-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--r-md);
+  border: 1px solid var(--bd);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+
+.tb-gallery-item.is-main {
+  border: 2px solid var(--gold);
+}
+
+.tb-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tb-gallery-acts {
+  position: absolute;
+  inset: auto 4px 4px 4px;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.tb-gallery-act {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--r-sm);
+  background: rgba(15, 42, 30, 0.78);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tb-gallery-act.is-starred {
+  background: var(--gold);
+}
+
+/* দুই কলাম ফর্ম লেআউট (বাম ৮/১২ + ডান ৪/১২ স্টিকি প্রকাশ প্যানেল) */
+.tb-form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: var(--sp-5);
+  align-items: start;
+}
+
+.tb-sticky-panel {
+  position: sticky;
+  top: calc(var(--topbar-h) + var(--sp-4));
+}
+
+@media (max-width: 1023px) {
+  .tb-form-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .tb-sticky-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 767px) {
+  .tb-form-row,
+  .tb-form-row--3 {
+    grid-template-columns: 1fr;
+  }
+}

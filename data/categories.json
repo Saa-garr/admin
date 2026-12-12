@@ -1,0 +1,9 @@
+[
+  { "id": 1, "slug": "wholesale", "name": "পাইকারি পণ্য", "description": "গরু, ছাগল, ধান, চাল ও খামারজাত পাইকারি পণ্য", "parent_id": null, "image_240": "assets/img/cats/wholesale-240.webp", "image_480": "assets/img/cats/wholesale-480.webp", "order": 1, "show_on_home": true, "is_active": true },
+  { "id": 11, "slug": "cow", "name": "গরু", "description": "সাহিওয়াল ও দেশি গরু", "parent_id": 1, "image_240": "assets/img/products/cow.jpg", "image_480": "assets/img/products/cow.jpg", "order": 1, "show_on_home": false, "is_active": true },
+  { "id": 12, "slug": "goat", "name": "ছাগল", "description": "ব্ল্যাক বেঙ্গল খাসি ও ছাগল", "parent_id": 1, "image_240": "assets/img/products/goat.jpg", "image_480": "assets/img/products/goat.jpg", "order": 2, "show_on_home": false, "is_active": true },
+  { "id": 2, "slug": "dairy", "name": "দুগ্ধজাত ও ডিম", "description": "খাঁটি গাওয়া ঘি, দুধ ও দেশি ডিম", "parent_id": null, "image_240": "assets/img/cats/dairy-240.webp", "image_480": "assets/img/cats/dairy-480.webp", "order": 2, "show_on_home": true, "is_active": true },
+  { "id": 3, "slug": "gur", "name": "খেজুর ও গুড়", "description": "শীতের খেজুর গুড় ও আজওয়া খেজুর", "parent_id": null, "image_240": "assets/img/cats/gur-240.webp", "image_480": "assets/img/cats/gur-480.webp", "order": 3, "show_on_home": true, "is_active": true },
+  { "id": 4, "slug": "khata", "name": "খাতা-কলম", "description": "স্টেশনারি ও ইঞ্জিনিয়ারিং ড্রয়িং সামগ্রী", "parent_id": null, "image_240": "assets/img/cats/khata-240.webp", "image_480": "assets/img/cats/khata-480.webp", "order": 4, "show_on_home": true, "is_active": true },
+  { "id": 5, "slug": "noor", "name": "নূর লিবাস", "description": "ইসলামিক পোশাক, আতর ও জায়নামাজ", "parent_id": null, "image_240": "assets/img/cats/noor-240.webp", "image_480": "assets/img/cats/noor-480.webp", "order": 5, "show_on_home": true, "is_active": true }
+]
